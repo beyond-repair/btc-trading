@@ -1,101 +1,31 @@
 # btc-trading
 
-```
-# Trading Prediction and Reinforcement Learning
+**Classification:** ARCHIVED candidate (not GitHub-archived).
+**Claim level:** 0.
+**Governance:** [ADL-Governance](https://github.com/beyond-repair/ADL-Governance).
 
-This repository contains code for training a neural network model to predict cryptocurrency prices and using reinforcement learning to make trading decisions. It utilizes historical price data, performs data preprocessing, trains a neural network model, and uses the trained model for price prediction. It also includes a custom trading environment implemented using Gym, where a PPO agent is trained to make trading decisions based on the predicted prices.
+Historical KuCoin/CSV sketch. **Not** a production trading system. **Not** a verified predictor. **Not** a live-funds bot.
 
-## Getting Started
+## Demonstrated on disk (UNVERIFIED runtime)
 
-To get started with this code, follow the instructions below:
+| Feature | State |
+|---------|-------|
+| `BTC-USD.csv` historical file | PRESENT |
+| `kucoin btc.py` script | PRESENT |
+| `requirements.txt` | PRESENT |
+| `neural_network.py` / `rl_trading.py` / `api_integration.py` | ABSENT (README previously described them) |
+| Tests / CI / LICENSE | ABSENT |
+| Live exchange execution | UNVERIFIED |
 
-### Prerequisites
+Prior README described NN + PPO + CoinAPI workflows that **are not in this tree**. Those descriptions are SUPERSEDED.
 
-Make sure you have the following libraries installed:
+## Not claimed
 
-- pandas
-- scikit-learn
-- keras
-- requests
-- gym
-- stable_baselines3
+- Profitability, alpha, or risk-managed execution
+- Model accuracy on out-of-sample data
+- Secret-safe API key handling
+- Successor relationship to FortiTrade / fantom bots
 
-### Installation
+## Operator path
 
-1. Clone this repository to your local machine:
-
-```
-gh repo clone beyond-repair/btc-trading
-```
-
-2. Navigate to the project directory:
-
-```
-cd trading-prediction-rl
-```
-
-3. Install the required libraries:
-
-```
-pip install -r requirements.txt
-```
-
-### Usage
-
-1. Prepare the Data:
-
-   - Place your historical price data in a CSV file named `btc_prices.csv` in the project directory. The data should have a column named 'Close' containing the closing prices.
-
-2. Neural Network Model:
-
-   - Open the `neural_network.py` file and modify the parameters of the neural network model as needed.
-   - Run the script to train the model and predict the next day's closing price:
-
-   ```
-   python neural_network.py
-   ```
-
-   The script will train the model, evaluate its performance, and print the predicted price.
-
-3. API Integration:
-
-   - Set your CoinAPI key by replacing `'YOUR_API_KEY'` with your actual API key in the `api_integration.py` file.
-   - Run the script to retrieve additional price data from CoinAPI:
-
-   ```
-   python api_integration.py
-   ```
-
-   The script will send an API request, process the response data, and print information about each data point.
-
-4. Reinforcement Learning:
-
-   - Customize the trading logic in the `TradingEnvironment` class in the `rl_trading.py` file, implementing actions, state updates, and reward calculations based on current and next prices.
-   - Run the script to train a PPO agent using the custom trading environment:
-
-   ```
-   python rl_trading.py
-   ```
-
-   The script will train the PPO agent and save the trained model.
-
-5. Prediction and Trading:
-
-   - Load the trained PPO model in the `rl_trading.py` file by specifying the model file path.
-   - Run the script to make predictions and perform trading actions:
-
-   ```
-   python rl_trading.py
-   ```
-
-   The script will load the model, make predictions in the environment, and execute trading actions based on the predictions.
-
-## License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## Acknowledgments
-
-- The code in this repository was inspired by various tutorials and examples available in the data science and reinforcement learning communities.
-- Special thanks to the authors and contributors of the libraries used in this project.
-```
+GitHub-archive when the operator executes `docs/archive_queue.md` in ADL-Governance. Do not delete. Do not rewrite history.
