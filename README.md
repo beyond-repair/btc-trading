@@ -1,3 +1,21 @@
+<div align="center">
+
+[![Lifecycle](https://img.shields.io/badge/●_ARCHIVE-64748b?style=for-the-badge&labelColor=0f0f23)](https://github.com/beyond-repair/ADL-Governance)
+[![Claim](https://img.shields.io/badge/Claim_0-22c55e?style=for-the-badge&labelColor=0f0f23)](https://github.com/beyond-repair/ADL-Governance/blob/main/docs/CLAIM_VALIDATION.md)
+[![Governance](https://img.shields.io/badge/ADL--Governance-7c3aed?style=for-the-badge&labelColor=0f0f23)](https://github.com/beyond-repair/ADL-Governance)
+
+```
+LIFECYCLE   ARCHIVE
+CLAIM       0
+NOT CLAIMED product · profit · deployment
+```
+
+</div>
+
+> **ARCHIVE QUEUE.** Historical only. Not a product.
+
+---
+
 # btc-trading
 
 **Classification:** ARCHIVED candidate (not GitHub-archived).
@@ -29,3 +47,14 @@ Prior README described NN + PPO + CoinAPI workflows that **are not in this tree*
 ## Operator path
 
 GitHub-archive when the operator executes `docs/archive_queue.md` in ADL-Governance. Do not delete. Do not rewrite history.
+
+
+---
+
+<div align="center">
+
+**REWRITE · BUILD · TRANSCEND**
+
+Governing source: [ADL-Governance](https://github.com/beyond-repair/ADL-Governance) · [Claim levels 0–5](https://github.com/beyond-repair/ADL-Governance/blob/main/docs/CLAIM_VALIDATION.md)
+
+</div>
